@@ -1,0 +1,4 @@
+[
+  { "user": "alice", "agent": "agent-1", "methods": ["GET", "POST"], "paths": ["/user", "/repos/*/issues", "/repos/*/pulls/**"] },
+  { "user": "bob",   "agent": "*",       "methods": ["GET"],         "paths": ["/**"] }
+]
